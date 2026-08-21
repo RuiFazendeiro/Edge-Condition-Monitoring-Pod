@@ -1,0 +1,3 @@
+/workspaces/Edge-Condition-Monitoring-Pod/build/CMakeFiles/unit_tests.dir
+/workspaces/Edge-Condition-Monitoring-Pod/build/CMakeFiles/edit_cache.dir
+/workspaces/Edge-Condition-Monitoring-Pod/build/CMakeFiles/rebuild_cache.dir

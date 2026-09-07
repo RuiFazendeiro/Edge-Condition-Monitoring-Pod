@@ -1,0 +1,12 @@
+# KiCad - Ficheiros temporários, backups e bloqueios locais
+*.bak
+*.kicad_prl
+*.lck
+_autosave-*
+*.tmp
+fp-info-cache
+
+# Modelos 3D pesados e exports temporários (se aplicável)
+# *.step
+# *.stp
+# hardware/gerbers/

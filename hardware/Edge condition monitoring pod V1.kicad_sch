@@ -1,0 +1,198 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c53e3ef7-cd8d-42d7-8460-fd300311a50f")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 97.79 63.5)
+		(size 27.94 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "12949386-3a6b-4fc9-a983-5ff14405835e")
+		(property "Sheetname" "Power Stage & Protection"
+			(at 97.79 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_stage_and_protection.kicad_sch"
+			(at 97.79 80.5946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Edge condition monitoring pod V1"
+				(path "/c53e3ef7-cd8d-42d7-8460-fd300311a50f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 66.04 92.71)
+		(size 27.94 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "845842ab-6a51-4489-9f96-deba0d5b59b5")
+		(property "Sheetname" "STM32 MCU & Debug"
+			(at 66.04 91.9984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "stm32_mcu_&_debug.kicad_sch"
+			(at 66.04 109.8046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Edge condition monitoring pod V1"
+				(path "/c53e3ef7-cd8d-42d7-8460-fd300311a50f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 129.54 92.71)
+		(size 27.94 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d1f387b1-ad84-43d2-a2cb-585518bdb178")
+		(property "Sheetname" "Can Bus Comms"
+			(at 129.54 91.9984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "can_bus_comms.kicad_sch"
+			(at 129.54 109.8046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Edge condition monitoring pod V1"
+				(path "/c53e3ef7-cd8d-42d7-8460-fd300311a50f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 97.79 123.19)
+		(size 27.94 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "dfe4cc19-1adf-476e-9b27-d51a165e2126")
+		(property "Sheetname" "Sensors & MicroSD"
+			(at 97.79 122.4784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors_&_microsd.kicad_sch"
+			(at 97.79 139.0146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Edge condition monitoring pod V1"
+				(path "/c53e3ef7-cd8d-42d7-8460-fd300311a50f"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
